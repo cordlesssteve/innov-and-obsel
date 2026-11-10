@@ -1,0 +1,15 @@
+# build artifacts
+*.so
+
+# generated outputs (regenerate via run_all.py)
+*.png
+*.csv
+outputs/
+validate_output.txt
+slice_output.txt
+slice_results.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
